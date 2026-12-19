@@ -46,7 +46,7 @@
         "vite": "^6.3.5",
         "vite-plugin-node-polyfills": "^0.24.0",
         "wavesurfer.js": "^7.10.2",
-        "web-demuxer": "^3.0.3",
+        "web-demuxer": "^4.1.0",
       },
       "devDependencies": {
         "@types/bun": "^1.2.20",
@@ -1079,7 +1079,7 @@
 
     "wavesurfer.js": ["wavesurfer.js@7.10.2", "", {}, "sha512-7ajXQ1x3nHfAxdkUavUfmVEYraCWYO6iV02Z5vnNqZf4qTkjQDVBO9/FjI3Ui0IrIrhPkklzDbZIhdo8qZIB6w=="],
 
-    "web-demuxer": ["web-demuxer@3.0.3", "", {}, "sha512-JP/wvZKxzKj3JWMqTo3S4sBg7yeIi4pEdHv22qOEpSfHbYNMlrEsAE1LVom+xoRE1QzBE7pl0BUQ/ah0uf4Z8w=="],
+    "web-demuxer": ["web-demuxer@4.1.0", "", {}, "sha512-g9IKTgntmnnqd4zk60Cy24zUJKFv+bujJl5BWRb8d+st+DwyJxLFaNqngCSZN9dYLG/o1e00NB7Prm++ioy0pg=="],
 
     "webidl-conversions": ["webidl-conversions@3.0.1", "", {}, "sha512-2JAn3z8AR6rjK8Sm8orRC0h/bcl/DqL7tRPdGZ4I1CjdF+EaMLmYxBHyXuKL849eucPFhvBoxMsflfOb8kxaeQ=="],
 
